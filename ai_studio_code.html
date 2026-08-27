@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neqtar Skin Studio | Luxury Skincare & Self-Care</title>
+    <meta name="description" content="Discover customized skincare, body-care and self-care experiences at Neqtar Skin Studio, including specialty facials, full-body scrubs, body waxing and virtual consultations.">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://neqtarskinstudio.com">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://neqtarskinstudio.com">
+    <meta property="og:title" content="Neqtar Skin Studio | Luxury Skincare & Self-Care">
+    <meta property="og:description" content="An intentional space for glow, wellness, and self-care. Customized care + intentional relaxation.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://neqtarskinstudio.com">
+    <meta property="twitter:title" content="Neqtar Skin Studio | Luxury Skincare & Self-Care">
+    <meta property="twitter:description" content="An intentional space for glow, wellness, and self-care. Customized care + intentional relaxation.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: "#FBF9F5",
+                        cream: "#F4EFEA",
+                        beige: "#E5DDD0",
+                        blush: "#F2E8E4",
+                        charcoal: "#1A1A1A",
+                        champagne: "#D4AF37",
+                        stoneDark: "#2C2A29",
+                        stoneMuted: "#8C827B"
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": "Neqtar Skin Studio",
+      "description": "An intentional space for glow, wellness, and self-care.",
+      "url": "https://neqtarskinstudio.com",
+      "sameAs": [
+        "https://instagram.com/neqtarskinstudio",
+        "https://tiktok.com/@neqtarskinstudio",
+        "https://threads.net/@neqtarskinstudio",
+        "https://facebook.com/neqtarskinstudio"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "14:00"
+        }
+      ],
+      "priceRange": "$$"
+    }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FBF9F5;
+            color: #1A1A1A;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FBF9F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #E5DDD0;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #8C827B;
+        }
+    </style>
+</head>
+<body class="bg-ivory text-charcoal antialiased selection:bg-stoneMuted/20">
+
+    <!-- Header / Navigation -->
+    <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent py-6">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
+            <a href="#home" class="group">
+                <span class="font-serif text-xl md:text-2xl tracking-[0.2em] font-medium uppercase text-charcoal block">Neqtar</span>
+                <span class="text-[10px] md:text-xs tracking-[0.3em] uppercase text-stoneMuted font-sans block">Skin Studio</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-xs uppercase tracking-[0.15em] text-charcoal/80 hover:text-charcoal transition-colors font-medium py-1">Home</a>
+                <a href="#about" class="text-xs uppercase tracking-[0.15em] text-charcoal/80 hover:text-charcoal transition-colors font-medium py-1">About</a>
+                <a href="#services" class="text-xs uppercase tracking-[0.15em] text-charcoal/80 hover:text-charcoal transition-colors font-medium py-1">Services</a>
+                <a href="#gallery" class="text-xs uppercase tracking-[0.15em] text-charcoal/80 hover:text-charcoal transition-colors font-medium py-1">Gallery</a>
+                <a href="#faqs" class="text-xs uppercase tracking-[0.15em] text-charcoal/80 hover:text-charcoal transition-colors font-medium py-1">FAQs</a>
+                <a href="#contact" class="text-xs uppercase tracking-[0.15em] text-charcoal/80 hover:text-charcoal transition-colors font-medium py-1">Contact</a>
+            </nav>
+
+            <div class="hidden md:block">
+                <a href="#booking" class="text-xs uppercase tracking-[0.15em] font-medium px-6 py-3 bg-charcoal text-ivory hover:bg-stoneDark transition-all duration-300 shadow-sm">
+                    Book Your Appointment
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-button" class="md:hidden text-charcoal p-2 focus:outline-none" aria-label="Toggle Menu">
+                <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-ivory border-b border-beige shadow-lg px-6 py-8 flex flex-col space-y-6">
+            <a href="#home" class="mobile-link text-sm uppercase tracking-[0.2em] text-charcoal font-medium">Home</a>
+            <a href="#about" class="mobile-link text-sm uppercase tracking-[0.2em] text-charcoal font-medium">About</a>
+            <a href="#services" class="mobile-link text-sm uppercase tracking-[0.2em] text-charcoal font-medium">Services</a>
+            <a href="#gallery" class="mobile-link text-sm uppercase tracking-[0.2em] text-charcoal font-medium">Gallery</a>
+            <a href="#faqs" class="mobile-link text-sm uppercase tracking-[0.2em] text-charcoal font-medium">FAQs</a>
+            <a href="#contact" class="mobile-link text-sm uppercase tracking-[0.2em] text-charcoal font-medium">Contact</a>
+            <div class="pt-4 border-t border-beige">
+                <a href="#booking" class="mobile-link block text-center text-xs uppercase tracking-[0.15em] font-medium px-6 py-3.5 bg-charcoal text-ivory">
+                    Book Your Appointment
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-ivory">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+            
+            <div class="lg:col-span-7 flex flex-col items-start z-10 space-y-8">
+                <div class="inline-flex items-center space-x-3 bg-blush px-4 py-1.5 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-champagne animate-pulse"></span>
+                    <span class="text-[11px] uppercase tracking-[0.25em] font-medium text-charcoal/80">Limited appointments available</span>
+                </div>
+
+                <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.1] text-charcoal tracking-tight">
+                    Luxury Skincare. <br>
+                    <span class="italic font-light">Intentional Results.</span>
+                </h1>
+
+                <p class="text-stoneDark text-base sm:text-lg max-w-xl font-light leading-relaxed">
+                    An intentional space for glow, wellness, and self-care—with customized skincare and relaxation experiences designed around you.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-4 w-full sm:w-auto pt-2">
+                    <a href="#booking" class="text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 bg-charcoal text-ivory hover:bg-stoneDark transition-all text-center shadow-sm">
+                        Book Your Appointment
+                    </a>
+                    <a href="#services" class="text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 border border-stoneMuted/40 text-charcoal hover:border-charcoal transition-all text-center">
+                        Explore Services
+                    </a>
+                </div>
+
+                <div class="pt-6 border-t border-beige flex items-center space-x-6 text-xs text-stoneDark">
+                    <div>
+                        <span class="font-serif text-lg font-medium text-charcoal block">5.0/5</span>
+                        <span class="tracking-wider uppercase text-[10px]">Google Rating (4 Reviews)</span>
+                    </div>
+                    <div class="w-[1px] h-8 bg-beige"></div>
+                    <div>
+                        <span class="font-serif text-lg font-medium text-charcoal block">Customized</span>
+                        <span class="tracking-wider uppercase text-[10px]">Care & Relaxation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 relative">
+                <div class="relative w-full aspect-[4/5] max-w-md mx-auto lg:max-w-none shadow-2xl overflow-hidden bg-cream">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=1000" alt="Neqtar Skin Studio luxury skincare and facial experience" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/20 via-transparent to-transparent"></div>
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-ivory p-6 shadow-xl hidden sm:block border border-beige max-w-[220px]">
+                    <p class="font-serif text-sm italic text-charcoal">"An intentional space for glow, wellness, and self-care."</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Brand Introduction / About Section -->
+    <section id="about" class="py-24 md:py-32 bg-cream/50 relative">
+        <div class="max-w-5xl mx-auto px-6 md:px-12 text-center space-y-8">
+            <span class="text-xs uppercase tracking-[0.3em] text-stoneMuted font-medium block">The Neqtar Philosophy</span>
+
+            <h2 class="font-serif text-3xl sm:text-5xl font-normal text-charcoal tracking-tight leading-tight">
+                An Intentional Space for <br>
+                <span class="italic font-light">Glow & Self-Care</span>
+            </h2>
+
+            <div class="w-16 h-[1px] bg-stoneMuted/40 mx-auto"></div>
+
+            <p class="text-stoneDark text-lg sm:text-xl font-light leading-relaxed max-w-3xl mx-auto">
+                Neqtar Skin Studio creates customized skincare and self-care experiences centered around glow, wellness, relaxation, and intentional care.
+            </p>
+
+            <div class="pt-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-left max-w-4xl mx-auto">
+                <div class="p-8 bg-ivory border border-beige shadow-sm">
+                    <h3 class="font-serif text-xl font-medium text-charcoal mb-3">Customized Care</h3>
+                    <p class="text-stoneDark text-sm leading-relaxed font-light">Thoughtful skincare experiences tailored around individual needs.</p>
+                </div>
+                <div class="p-8 bg-ivory border border-beige shadow-sm">
+                    <h3 class="font-serif text-xl font-medium text-charcoal mb-3">Intentional Relaxation</h3>
+                    <p class="text-stoneDark text-sm leading-relaxed font-light">A calm approach that makes self-care part of the experience.</p>
+                </div>
+                <div class="p-8 bg-ivory border border-beige shadow-sm">
+                    <h3 class="font-serif text-xl font-medium text-charcoal mb-3">Glow-Focused Experiences</h3>
+                    <p class="text-stoneDark text-sm leading-relaxed font-light">Skincare and body-care rituals designed around healthy-looking, radiant skin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 md:py-32 bg-ivory">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-[0.3em] text-stoneMuted font-medium block">Curated Offerings</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-normal text-charcoal">
+                    Curated Care, <span class="italic font-light">Designed Around You</span>
+                </h2>
+                <p class="text-stoneDark text-base font-light">Explore our professional treatments crafted for skin rejuvenation and self-care.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1 -->
+                <div class="group bg-cream/30 border border-beige flex flex-col justify-between overflow-hidden transition-all duration-300 hover:shadow-xl hover:border-stoneMuted/40">
+                    <div>
+                        <div class="relative w-full aspect-[16/10] overflow-hidden bg-cream">
+                            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&q=80&w=800" alt="Full-Body Scrubs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-ivory/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-[0.2em] font-medium text-charcoal">Body Care</div>
+                        </div>
+                        <div class="p-8 space-y-3">
+                            <h3 class="font-serif text-2xl font-normal text-charcoal">Full-Body Scrubs</h3>
+                            <p class="text-stoneDark text-sm font-light leading-relaxed">Full-body exfoliation and self-care experiences designed around dry/flaky skin, rough texture, dull-looking skin, strawberry legs, and ingrown hairs.</p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="#booking" class="inline-flex items-center text-xs uppercase tracking-[0.2em] font-medium text-charcoal border-b border-charcoal pb-1 hover:text-stoneMuted hover:border-stoneMuted transition-all">Book Now &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group bg-cream/30 border border-beige flex flex-col justify-between overflow-hidden transition-all duration-300 hover:shadow-xl hover:border-stoneMuted/40">
+                    <div>
+                        <div class="relative w-full aspect-[16/10] overflow-hidden bg-cream">
+                            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=800" alt="Specialty Facials" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-ivory/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-[0.2em] font-medium text-charcoal">Facial Care</div>
+                        </div>
+                        <div class="p-8 space-y-3">
+                            <h3 class="font-serif text-2xl font-normal text-charcoal">Specialty Facials</h3>
+                            <p class="text-stoneDark text-sm font-light leading-relaxed">Personalized skincare experiences customized to your unique skin condition, combining professional care and intentional relaxation.</p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="#booking" class="inline-flex items-center text-xs uppercase tracking-[0.2em] font-medium text-charcoal border-b border-charcoal pb-1 hover:text-stoneMuted hover:border-stoneMuted transition-all">Book Now &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group bg-cream/30 border border-beige flex flex-col justify-between overflow-hidden transition-all duration-300 hover:shadow-xl hover:border-stoneMuted/40">
+                    <div>
+                        <div class="relative w-full aspect-[16/10] overflow-hidden bg-cream">
+                            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&q=80&w=800" alt="Body Waxing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-ivory/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-[0.2em] font-medium text-charcoal">Grooming</div>
+                        </div>
+                        <div class="p-8 space-y-3">
+                            <h3 class="font-serif text-2xl font-normal text-charcoal">Body Waxing</h3>
+                            <p class="text-stoneDark text-sm font-light leading-relaxed">Professional body-waxing services delivered with meticulous attention to comfort, skin protection, and smoothness.</p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="#booking" class="inline-flex items-center text-xs uppercase tracking-[0.2em] font-medium text-charcoal border-b border-charcoal pb-1 hover:text-stoneMuted hover:border-stoneMuted transition-all">Book Now &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="group bg-cream/30 border border-beige flex flex-col justify-between overflow-hidden transition-all duration-300 hover:shadow-xl hover:border-stoneMuted/40">
+                    <div>
+                        <div class="relative w-full aspect-[16/10] overflow-hidden bg-cream">
+                            <img src="https://images.unsplash.com/photo-1512290900672-17865231c6ff?auto=format&fit=crop&q=80&w=800" alt="Relaxation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-ivory/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-[0.2em] font-medium text-charcoal">Wellness</div>
+                        </div>
+                        <div class="p-8 space-y-3">
+                            <h3 class="font-serif text-2xl font-normal text-charcoal">Relaxation</h3>
+                            <p class="text-stoneDark text-sm font-light leading-relaxed">Intentional relaxation experiences integrated into your studio visit to soothe the nervous system and calm the mind.</p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="#booking" class="inline-flex items-center text-xs uppercase tracking-[0.2em] font-medium text-charcoal border-b border-charcoal pb-1 hover:text-stoneMuted hover:border-stoneMuted transition-all">Book Now &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="group bg-cream/30 border border-beige flex flex-col justify-between overflow-hidden transition-all duration-300 hover:shadow-xl hover:border-stoneMuted/40">
+                    <div>
+                        <div class="relative w-full aspect-[16/10] overflow-hidden bg-cream">
+                            <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&q=80&w=800" alt="Virtual Consultation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-ivory/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-[0.2em] font-medium text-charcoal">Consultation</div>
+                        </div>
+                        <div class="p-8 space-y-3">
+                            <h3 class="font-serif text-2xl font-normal text-charcoal">Virtual Consultation | Skin + Regimen</h3>
+                            <p class="text-stoneDark text-sm font-light leading-relaxed">Personalized skincare consultation remotely. Receive expert guidance and regimen planning from wherever you are.</p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="#booking" class="inline-flex items-center text-xs uppercase tracking-[0.2em] font-medium text-charcoal border-b border-charcoal pb-1 hover:text-stoneMuted hover:border-stoneMuted transition-all">Book Now &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="group bg-cream/30 border border-beige flex flex-col justify-between overflow-hidden transition-all duration-300 hover:shadow-xl hover:border-stoneMuted/40">
+                    <div>
+                        <div class="relative w-full aspect-[16/10] overflow-hidden bg-cream">
+                            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=800" alt="In-Studio Glow Rituals" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 bg-ivory/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-[0.2em] font-medium text-charcoal">Signature</div>
+                        </div>
+                        <div class="p-8 space-y-3">
+                            <h3 class="font-serif text-2xl font-normal text-charcoal">In-Studio Glow Rituals</h3>
+                            <p class="text-stoneDark text-sm font-light leading-relaxed">Customized skincare and self-care sessions performed in-studio for luminous, refreshed, healthy-looking skin.</p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8 pt-2">
+                        <a href="#booking" class="inline-flex items-center text-xs uppercase tracking-[0.2em] font-medium text-charcoal border-b border-charcoal pb-1 hover:text-stoneMuted hover:border-stoneMuted transition-all">Book Now &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Full-Body Scrub Feature Section -->
+    <section class="py-24 md:py-32 bg-stoneDark text-ivory relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-6 relative">
+                <div class="relative w-full aspect-[4/5] shadow-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&q=80&w=1000" alt="Full-body scrub exfoliation treatment at Neqtar Skin Studio" class="w-full h-full object-cover filter contrast-[1.05]">
+                </div>
+            </div>
+
+            <div class="lg:col-span-6 space-y-8">
+                <span class="text-xs uppercase tracking-[0.3em] text-champagne font-medium block">Signature Body Care</span>
+
+                <h2 class="font-serif text-4xl sm:text-5xl font-normal tracking-tight leading-tight">
+                    Reveal Softer, <br>
+                    <span class="italic font-light">Smoother-Looking Skin</span>
+                </h2>
+
+                <p class="text-ivory/80 text-base sm:text-lg font-light leading-relaxed">
+                    Our full-body exfoliation and self-care experiences are designed around your skin's unique texture and appearance.
+                </p>
+
+                <ul class="space-y-4 pt-2 border-t border-ivory/10">
+                    <li class="flex items-center space-x-3 text-sm font-light text-ivory/90"><span class="w-1.5 h-1.5 rounded-full bg-champagne"></span><span>Dry/flaky skin care</span></li>
+                    <li class="flex items-center space-x-3 text-sm font-light text-ivory/90"><span class="w-1.5 h-1.5 rounded-full bg-champagne"></span><span>Rough texture refinement</span></li>
+                    <li class="flex items-center space-x-3 text-sm font-light text-ivory/90"><span class="w-1.5 h-1.5 rounded-full bg-champagne"></span><span>Dull-looking skin revitalization</span></li>
+                    <li class="flex items-center space-x-3 text-sm font-light text-ivory/90"><span class="w-1.5 h-1.5 rounded-full bg-champagne"></span><span>Strawberry-leg appearance management</span></li>
+                    <li class="flex items-center space-x-3 text-sm font-light text-ivory/90"><span class="w-1.5 h-1.5 rounded-full bg-champagne"></span><span>Ingrown-hair appearance support</span></li>
+                </ul>
+
+                <div class="pt-4">
+                    <a href="#booking" class="inline-block text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 bg-ivory text-charcoal hover:bg-cream transition-all shadow-md">
+                        Book a Body Scrub
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Specialty Facials Section -->
+    <section class="py-24 md:py-32 bg-ivory">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-6 space-y-8 order-2 lg:order-1">
+                <span class="text-xs uppercase tracking-[0.3em] text-stoneMuted font-medium block">Personalized Skincare</span>
+
+                <h2 class="font-serif text-4xl sm:text-5xl font-normal text-charcoal tracking-tight leading-tight">
+                    Your Skin, <br>
+                    <span class="italic font-light">Your Ritual</span>
+                </h2>
+
+                <p class="text-stoneDark text-base sm:text-lg font-light leading-relaxed">
+                    Specialty facials are presented as personalized skincare experiences designed to nourish your complexion through tailored care and restorative relaxation.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+                    <div class="border-l border-charcoal/30 pl-4">
+                        <h3 class="font-serif text-lg font-medium text-charcoal mb-1">Personalized Care</h3>
+                        <p class="text-xs text-stoneDark font-light leading-relaxed">Tailored exclusively to your current skin needs.</p>
+                    </div>
+                    <div class="border-l border-charcoal/30 pl-4">
+                        <h3 class="font-serif text-lg font-medium text-charcoal mb-1">Skin-Focused Routines</h3>
+                        <p class="text-xs text-stoneDark font-light leading-relaxed">Mindful techniques and professional self-care rituals.</p>
+                    </div>
+                </div>
+
+                <div class="pt-4">
+                    <a href="#booking" class="inline-block text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 bg-charcoal text-ivory hover:bg-stoneDark transition-all shadow-sm">
+                        Explore Facials
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-6 relative order-1 lg:order-2">
+                <div class="relative w-full aspect-[4/5] shadow-xl overflow-hidden bg-cream">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=1000" alt="Specialty Facials at Neqtar" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Virtual Consultation Section -->
+    <section class="py-24 md:py-32 bg-cream/60">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-6 relative">
+                <div class="relative w-full aspect-[4/3] shadow-xl overflow-hidden bg-ivory">
+                    <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&q=80&w=1000" alt="Virtual Consultation" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <div class="lg:col-span-6 space-y-6">
+                <span class="text-xs uppercase tracking-[0.3em] text-stoneMuted font-medium block">Remote Expertise</span>
+
+                <h2 class="font-serif text-3xl sm:text-5xl font-normal text-charcoal tracking-tight leading-tight">
+                    Skincare Guidance, <br>
+                    <span class="italic font-light">Wherever You Are</span>
+                </h2>
+
+                <div class="inline-block bg-blush px-4 py-2 border border-beige">
+                    <span class="text-xs uppercase tracking-[0.15em] font-medium text-charcoal block">Virtual Consultation | Skin + Regimen</span>
+                </div>
+
+                <p class="text-stoneDark text-base sm:text-lg font-light leading-relaxed">
+                    Connect with us remotely for personalized skincare guidance and tailored home regimen planning designed around your daily routine.
+                </p>
+
+                <div class="pt-2">
+                    <a href="#booking" class="inline-block text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 bg-charcoal text-ivory hover:bg-stoneDark transition-all shadow-sm">
+                        Book a Virtual Consultation
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 md:py-32 bg-ivory">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-[0.3em] text-stoneMuted font-medium block">The Neqtar Experience</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-normal text-charcoal">
+                    Why Choose <span class="italic font-light">Neqtar</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="p-8 bg-cream/40 border border-beige flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="font-serif text-xs text-stoneMuted tracking-widest block mb-4">01</span>
+                        <h3 class="font-serif text-2xl font-normal text-charcoal mb-3">Customized Care</h3>
+                        <p class="text-stoneDark text-sm font-light leading-relaxed">Thoughtful skincare experiences tailored around individual needs.</p>
+                    </div>
+                </div>
+                <div class="p-8 bg-cream/40 border border-beige flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="font-serif text-xs text-stoneMuted tracking-widest block mb-4">02</span>
+                        <h3 class="font-serif text-2xl font-normal text-charcoal mb-3">Intentional Relaxation</h3>
+                        <p class="text-stoneDark text-sm font-light leading-relaxed">A calm approach that makes self-care part of the experience.</p>
+                    </div>
+                </div>
+                <div class="p-8 bg-cream/40 border border-beige flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="font-serif text-xs text-stoneMuted tracking-widest block mb-4">03</span>
+                        <h3 class="font-serif text-2xl font-normal text-charcoal mb-3">Glow-Focused Experiences</h3>
+                        <p class="text-stoneDark text-sm font-light leading-relaxed">Skincare and body-care rituals designed around healthy-looking, radiant skin.</p>
+                    </div>
+                </div>
+                <div class="p-8 bg-cream/40 border border-beige flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="font-serif text-xs text-stoneMuted tracking-widest block mb-4">04</span>
+                        <h3 class="font-serif text-2xl font-normal text-charcoal mb-3">In-Person + Virtual</h3>
+                        <p class="text-stoneDark text-sm font-light leading-relaxed">Options for both in-studio experiences and virtual skincare consultations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 md:py-32 bg-cream/30">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-[0.3em] text-stoneMuted font-medium block">Visual Atmosphere</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-normal text-charcoal">The Neqtar Experience</h2>
+                <p class="text-stoneDark text-base font-light">A glimpse into our intentional space for glow, wellness, and self-care.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="relative aspect-[4/5] overflow-hidden bg-ivory shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=800" alt="Neqtar Skin Studio minimalist interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-charcoal/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-ivory text-xs uppercase tracking-[0.2em] font-medium">@neqtarskinstudio</span>
+                    </div>
+                </div>
+                <div class="relative aspect-[4/5] overflow-hidden bg-ivory shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1512290900672-17865231c6ff?auto=format&fit=crop&q=80&w=800" alt="Luxury skincare products" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-charcoal/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-ivory text-xs uppercase tracking-[0.2em] font-medium">@neqtarskinstudio</span>
+                    </div>
+                </div>
+                <div class="relative aspect-[4/5] overflow-hidden bg-ivory shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=800" alt="Calming studio atmosphere" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-charcoal/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-ivory text-xs uppercase tracking-[0.2em] font-medium">@neqtarskinstudio</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://instagram.com/neqtarskinstudio" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 text-xs uppercase tracking-[0.2em] font-medium text-charcoal border-b border-charcoal pb-1 hover:text-stoneMuted hover:border-stoneMuted transition-all">
+                    <span>Follow @neqtarskinstudio</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Social Links Section -->
+    <section class="py-16 bg-ivory border-y border-beige">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 text-center space-y-8">
+            <span class="text-xs uppercase tracking-[0.3em] text-stoneMuted font-medium block">Connect With Us</span>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <a href="https://instagram.com/neqtarskinstudio" target="_blank" rel="noopener noreferrer" class="p-6 bg-cream/40 border border-beige hover:bg-cream transition-all flex flex-col items-center space-y-2 group">
+                    <span class="font-serif text-lg text-charcoal group-hover:text-stoneMuted transition-colors">Instagram</span>
+                    <span class="text-xs text-stoneDark font-light tracking-wider">@neqtarskinstudio</span>
+                </a>
+                <a href="https://tiktok.com/@neqtarskinstudio" target="_blank" rel="noopener noreferrer" class="p-6 bg-cream/40 border border-beige hover:bg-cream transition-all flex flex-col items-center space-y-2 group">
+                    <span class="font-serif text-lg text-charcoal group-hover:text-stoneMuted transition-colors">TikTok</span>
+                    <span class="text-xs text-stoneDark font-light tracking-wider">@neqtarskinstudio</span>
+                </a>
+                <a href="https://threads.net/@neqtarskinstudio" target="_blank" rel="noopener noreferrer" class="p-6 bg-cream/40 border border-beige hover:bg-cream transition-all flex flex-col items-center space-y-2 group">
+                    <span class="font-serif text-lg text-charcoal group-hover:text-stoneMuted transition-colors">Threads</span>
+                    <span class="text-xs text-stoneDark font-light tracking-wider">@neqtarskinstudio</span>
+                </a>
+                <a href="https://facebook.com/neqtarskinstudio" target="_blank" rel="noopener noreferrer" class="p-6 bg-cream/40 border border-beige hover:bg-cream transition-all flex flex-col items-center space-y-2 group">
+                    <span class="font-serif text-lg text-charcoal group-hover:text-stoneMuted transition-colors">Facebook</span>
+                    <span class="text-xs text-stoneDark font-light tracking-wider">Neqtar Skin Studio</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking CTA Section -->
+    <section class="py-24 md:py-32 bg-stoneDark text-ivory text-center relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-6 md:px-12 space-y-8 relative z-10">
+            <span class="text-xs uppercase tracking-[0.3em] text-champagne font-medium block">Limited appointments available</span>
+
+            <h2 class="font-serif text-4xl sm:text-6xl font-normal tracking-tight leading-tight">
+                Ready for Your Next <br>
+                <span class="italic font-light">Glow Ritual?</span>
+            </h2>
+
+            <p class="text-ivory/80 text-base sm:text-lg max-w-xl mx-auto font-light leading-relaxed">
+                Reserve your time for intentional skincare and self-care.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6 pt-4">
+                <a href="#booking" class="w-full sm:w-auto text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 bg-ivory text-charcoal hover:bg-cream transition-all shadow-md">
+                    Book Your Appointment
+                </a>
+                <a href="#booking" class="w-full sm:w-auto text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 border border-ivory/40 text-ivory hover:bg-ivory/10 transition-all">
+                    Virtual Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faqs" class="py-24 md:py-32 bg-ivory">
+        <div class="max-w-4xl mx-auto px-6 md:px-12">
+            <div class="text-center mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-[0.3em] text-stoneMuted font-medium block">Common Questions</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-normal text-charcoal">
+                    Frequently Asked <span class="italic font-light">Questions</span>
+                </h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="bg-cream/40 border border-beige transition-all faq-item">
+                    <button class="faq-button w-full p-6 text-left flex items-center justify-between focus:outline-none">
+                        <span class="font-serif text-xl font-normal text-charcoal">How do I book an appointment?</span>
+                        <svg class="w-5 h-5 text-stoneMuted transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-stoneDark text-sm sm:text-base font-light leading-relaxed border-t border-beige pt-4">
+                        You can easily reserve your appointment by using the booking option or contacting Neqtar through its official channels.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-cream/40 border border-beige transition-all faq-item">
+                    <button class="faq-button w-full p-6 text-left flex items-center justify-between focus:outline-none">
+                        <span class="font-serif text-xl font-normal text-charcoal">Does Neqtar offer virtual consultations?</span>
+                        <svg class="w-5 h-5 text-stoneMuted transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-stoneDark text-sm sm:text-base font-light leading-relaxed border-t border-beige pt-4">
+                        Yes. Include the Virtual Consultation | Skin + Regimen service.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-cream/40 border border-beige transition-all faq-item">
+                    <button class="faq-button w-full p-6 text-left flex items-center justify-between focus:outline-none">
+                        <span class="font-serif text-xl font-normal text-charcoal">What services are available?</span>
+                        <svg class="w-5 h-5 text-stoneMuted transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-stoneDark text-sm sm:text-base font-light leading-relaxed border-t border-beige pt-4">
+                        Full-body scrubs, specialty facials, body waxing, relaxation, virtual consultations, and in-studio glow rituals.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-cream/40 border border-beige transition-all faq-item">
+                    <button class="faq-button w-full p-6 text-left flex items-center justify-between focus:outline-none">
+                        <span class="font-serif text-xl font-normal text-charcoal">Are appointments required?</span>
+                        <svg class="w-5 h-5 text-stoneMuted transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-stoneDark text-sm sm:text-base font-light leading-relaxed border-t border-beige pt-4">
+                        Appointments are recommended; availability may be limited.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-cream/40 border border-beige transition-all faq-item">
+                    <button class="faq-button w-full p-6 text-left flex items-center justify-between focus:outline-none">
+                        <span class="font-serif text-xl font-normal text-charcoal">What should I expect from a Neqtar experience?</span>
+                        <svg class="w-5 h-5 text-stoneMuted transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-stoneDark text-sm sm:text-base font-light leading-relaxed border-t border-beige pt-4">
+                        Describe customized care, intentional relaxation, and skincare/self-care.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="py-24 md:py-32 bg-cream/40">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase tracking-[0.3em] text-stoneMuted font-medium block">Studio Information</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-normal text-charcoal">Find Neqtar Skin Studio</h2>
+                <p class="text-stoneDark text-base font-light">Intentional care and relaxation delivered in a private studio environment.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Location Card -->
+                <div class="lg:col-span-6 bg-ivory p-8 sm:p-12 border border-beige shadow-sm space-y-8">
+                    <div class="space-y-4">
+                        <h3 class="font-serif text-2xl text-charcoal">Studio Location</h3>
+                        <p class="text-stoneDark text-sm font-light leading-relaxed">
+                            In-Studio appointments available by booking.
+                        </p>
+                    </div>
+
+                    <div>
+                        <a href="https://maps.app.goo.gl/SXu4MfSPYR25quWx9?g_st=ac" target="_blank" rel="noopener noreferrer" class="inline-block text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 bg-charcoal text-ivory hover:bg-stoneDark transition-all shadow-sm">
+                            Open in Google Maps
+                        </a>
+                    </div>
+
+                    <div class="pt-6 border-t border-beige space-y-4">
+                        <h4 class="font-serif text-lg text-charcoal">Direct Channels</h4>
+                        <div class="space-y-2 text-xs tracking-wider uppercase text-stoneDark">
+                            <p>Instagram: @neqtarskinstudio</p>
+                            <p>TikTok: @neqtarskinstudio</p>
+                            <p>Threads: @neqtarskinstudio</p>
+                            <p>Facebook: Neqtar Skin Studio</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hours Card -->
+                <div class="lg:col-span-6 bg-ivory p-8 sm:p-12 border border-beige shadow-sm space-y-8">
+                    <div class="space-y-4">
+                        <h3 class="font-serif text-2xl text-charcoal">Hours</h3>
+                        <p class="text-stoneDark text-xs uppercase tracking-widest font-medium">Appointments recommended.</p>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center py-2 border-b border-beige/60 text-sm">
+                            <span class="text-charcoal font-medium">Monday</span>
+                            <span class="text-stoneDark font-light">9:00 AM – 2:00 PM</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-beige/60 text-sm">
+                            <span class="text-charcoal font-medium">Tuesday</span>
+                            <span class="text-stoneDark font-light">9:00 AM – 2:00 PM</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-beige/60 text-sm">
+                            <span class="text-charcoal font-medium">Wednesday</span>
+                            <span class="text-stoneDark font-light">9:00 AM – 2:00 PM</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-beige/60 text-sm">
+                            <span class="text-charcoal font-medium">Thursday</span>
+                            <span class="text-stoneDark font-light">9:00 AM – 2:00 PM</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-beige/60 text-sm">
+                            <span class="text-charcoal font-medium">Friday</span>
+                            <span class="text-stoneDark font-light">9:00 AM – 2:00 PM</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-beige/60 text-sm">
+                            <span class="text-charcoal font-medium">Saturday</span>
+                            <span class="text-stoneDark font-light">Closed</span>
+                        </div>
+                        <div class="flex justify-between items-center py-2 border-b border-beige/60 text-sm">
+                            <span class="text-charcoal font-medium">Sunday</span>
+                            <span class="text-stoneDark font-light">Closed</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="#booking" class="inline-block text-xs uppercase tracking-[0.2em] font-medium px-8 py-4 border border-charcoal text-charcoal hover:bg-charcoal hover:text-ivory transition-all">
+                            Reserve Appointment
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-ivory py-20 border-t border-stoneMuted/20">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-ivory/10">
+            
+            <div class="md:col-span-5 space-y-6">
+                <a href="#home" class="inline-block">
+                    <span class="font-serif text-2xl tracking-[0.2em] font-medium uppercase text-ivory block">Neqtar</span>
+                    <span class="text-xs tracking-[0.3em] uppercase text-stoneMuted font-sans block">Skin Studio</span>
+                </a>
+                <p class="text-ivory/70 text-sm font-light max-w-sm leading-relaxed">
+                    Luxury skincare. Intentional results. An intentional space for glow, wellness, and self-care.
+                </p>
+                <div class="pt-2">
+                    <a href="#booking" class="inline-block text-xs uppercase tracking-[0.2em] font-medium px-6 py-3 bg-ivory text-charcoal hover:bg-cream transition-all">
+                        Book Your Appointment
+                    </a>
+                </div>
+            </div>
+
+            <div class="md:col-span-3 space-y-4">
+                <h4 class="text-xs uppercase tracking-[0.3em] font-medium text-champagne">Links</h4>
+                <ul class="space-y-3">
+                    <li><a href="#home" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">Home</a></li>
+                    <li><a href="#about" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">About</a></li>
+                    <li><a href="#services" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">Services</a></li>
+                    <li><a href="#gallery" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">Gallery</a></li>
+                    <li><a href="#faqs" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">FAQs</a></li>
+                    <li><a href="#contact" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="md:col-span-4 space-y-4">
+                <h4 class="text-xs uppercase tracking-[0.3em] font-medium text-champagne">Social</h4>
+                <ul class="space-y-3">
+                    <li><a href="https://instagram.com/neqtarskinstudio" target="_blank" rel="noopener noreferrer" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">Instagram</a></li>
+                    <li><a href="https://tiktok.com/@neqtarskinstudio" target="_blank" rel="noopener noreferrer" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">TikTok</a></li>
+                    <li><a href="https://threads.net/@neqtarskinstudio" target="_blank" rel="noopener noreferrer" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">Threads</a></li>
+                    <li><a href="https://facebook.com/neqtarskinstudio" target="_blank" rel="noopener noreferrer" class="text-xs uppercase tracking-[0.15em] text-ivory/80 hover:text-ivory transition-colors font-light">Facebook</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 md:px-12 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-ivory/60 font-light">
+            <p>© 2026 Neqtar Skin Studio. All rights reserved.</p>
+            <p class="mt-4 sm:mt-0 uppercase tracking-widest text-[10px]">Customized care + intentional relaxation.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Sticky Header scroll effect
+        const header = document.getElementById('site-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 30) {
+                header.classList.add('bg-ivory/95', 'backdrop-blur-md', 'shadow-sm', 'border-b', 'border-beige');
+                header.classList.remove('bg-transparent', 'py-6');
+                header.classList.add('py-4');
+            } else {
+                header.classList.remove('bg-ivory/95', 'backdrop-blur-md', 'shadow-sm', 'border-b', 'border-beige');
+                header.classList.add('bg-transparent', 'py-6');
+                header.classList.remove('py-4');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const closeIcon = document.getElementById('close-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+            menuIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        }
+
+        mobileMenuButton.addEventListener('click', toggleMobileMenu);
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (!mobileMenu.classList.contains('hidden')) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const button = item.querySelector('.faq-button');
+            const content = item.querySelector('.faq-content');
+            const icon = button.querySelector('svg');
+
+            button.addEventListener('click', () => {
+                const isOpen = !content.classList.contains('hidden');
+                
+                // Close all other accordions
+                faqItems.forEach(otherItem => {
+                    otherItem.querySelector('.faq-content').classList.add('hidden');
+                    otherItem.querySelector('svg').classList.remove('rotate-180');
+                });
+
+                if (isOpen) {
+                    content.classList.add('hidden');
+                    icon.classList.remove('rotate-180');
+                } else {
+                    content.classList.remove('hidden');
+                    icon.classList.add('rotate-180');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
